@@ -5,10 +5,10 @@ feature-img: assets/maya.jpg
 thumbnail: assets/tools/hunter.png
 description: "The TD, TD2, AFOP, XDEF, SWOL Asset Extractor"
 order: 0
-date: 2026-09-16
+date: 2026-12-06
 ---
 
-# Hunter - The TD, TD2, AFOP, XDEF, SWOL Asset Extractor
+# Hunter - The TD, TD2, AFOP, XDEF, SWOL, RMLR Asset Extractor
 Extracts all assets from the games:
 
 - "The Division"
@@ -16,6 +16,7 @@ Extracts all assets from the games:
 - "Avatar Frontiers of Pandora"
 - "XDefiant"
 - "Star Wars Outlaws"
+- "Rayman Legends Retold"
 
 This software was developed by [DTZxPorter](https://twitter.com/dtzxporter).
 
@@ -27,7 +28,7 @@ This software was developed by [DTZxPorter](https://twitter.com/dtzxporter).
 
 > **IMPORTANT:** This software comes with no warranty what so ever. Use at your own risk.
 
-- Download (Windows x64): [Hunter (v2.29)](https://tools.dtzxporter.com/hunter/Hunter-v2.2.9.zip).
+- Download (Windows x64): [Hunter (v2.30)](https://tools.dtzxporter.com/hunter/Hunter-v2.3.0.zip).
   - Windows 10+ officially supported.
 
 ## 👉 Usage:
@@ -49,6 +50,7 @@ Read the new game tools tutorial: [Game Tool Tutorial](https://dtzxporter.com/ga
 > **NOTE:** There is no need to open the `sdf_streaming` toc file, as it only references assets in the main toc file.
 
 ## 📌 Versioning:
+- 2.30 - Fixed rare issue with weights and add support for RMLR.
 - 2.29 - Update program library for bug fixes and improvements.
 - 2.28 - Update program library for ui improvements.
 - 2.27 - Bug fixes and improvements to graph decompiler.
