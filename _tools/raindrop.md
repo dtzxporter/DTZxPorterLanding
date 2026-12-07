@@ -3,16 +3,17 @@ layout: post
 title: Raindrop
 feature-img: assets/maya.jpg
 thumbnail: assets/tools/raindrop.png
-description: "The AFOP, Outlaws Mod Loader"
+description: "The AFOP, Outlaws, Rayman Mod Loader"
 order: 12
-date: 2026-10-07
+date: 2026-12-06
 ---
 
-# Raindrop - The AFOP, Outlaws Mod Loader
+# Raindrop - The AFOP, Outlaws, Rayman Mod Loader
 Allows modding the games:
 
 - "Avatar Frontiers of Pandora"
 - "Star Wars Outlaws"
+- "Rayman Legends Retold"
  
 by loading assets on disk.
 
@@ -26,7 +27,7 @@ by loading assets on disk.
 
 > **NOTICE:** Please link back to this page in order for others to install raindrop to ensure they're using the latest version.
 
-- Download (Windows x64): [Raindrop (v1.05)](https://tools.dtzxporter.com/raindrop/Raindrop-v1.0.5.zip).
+- Download (Windows x64): [Raindrop (v1.06)](https://tools.dtzxporter.com/raindrop/Raindrop-v1.0.6.zip).
   - Windows 10+ officially supported.
   - Some users have reported success on linux via wine.
 
@@ -39,6 +40,7 @@ Raindrop loads loose files when placed in the correct folders next to the game. 
   - It should be placed in the same folder as one of the following files:
     - Avatar Frontiers of Pandora: `afop.exe`, `afop_plus.exe`.
     - Star Wars Outlaws: `outlaws.exe`, `outlaws_plus.exe`.
+    - Rayman Legends Retold: `raymanlegendsretold.exe`, `raymanlegendsretold_steam.exe`.
 - That's it! Be on the lookout for the "Raindrop" logo on the main menu to know it loaded properly.
 
 ## ⚙️ Utilities
@@ -49,6 +51,7 @@ A collection of small tools that will help with modding games that Raindrop supp
   - [Download (v1.00)](https://tools.dtzxporter.com/uidrehash/Uidrehash-v1.0.0.zip)
 
 ## 📌 Versioning:
+- 1.06 - Support for rayman.
 - 1.05 - Fixed an issue with saving settings.
 - 1.04 - Support loading asi plugins.
 - 1.03 - Update error to warn about other modloaders.
